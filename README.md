@@ -5,7 +5,7 @@ A real-time Computational Fluid Dynamics (CFD) wind tunnel running a **D2Q9 Latt
 ## Live Hardware Demos
 
 ### 1. Interactive Mouse-Controlled Moving Obstacle & Wake Dynamics (921.6k Baud USB OTG FS CDC)
-<video src="https://github.com/ali45-max/stm32f407-baremetal-lbm-wind-tunnel/raw/main/assets/interactive_usb_demo.mp4" controls width="100%"></video>
+VIDEO_BURAYA_SURUKLENECEK
 
 ### 2. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
 https://github.com/user-attachments/assets/442900ba-6fe9-4f17-86f9-aaedd3c86fa9
@@ -29,4 +29,5 @@ https://github.com/user-attachments/assets/2c351f96-f1b9-463b-a5e4-d4a2a645a0ce
 | `firmware/*.ld` | STM32F407VGT6 Flash and SRAM memory layout linker scripts |
 | `viewer_usb.cpp` | Win32 GDI real-time heatmap renderer with interactive mouse obstacle & AoA wheel control |
 | `assets/interactive_usb_demo.mp4` | Live capture of real-time mouse-driven cylinder boundary interaction over USB CDC |
+
 
