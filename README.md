@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/dfb5583d-5799-428c-87a2-4293f630bce8
+
 ﻿# STM32F407 Bare-Metal D2Q9 LBM Wind Tunnel & Custom USB OTG FS CDC Driver
 
 A real-time Computational Fluid Dynamics (CFD) wind tunnel running a **D2Q9 Lattice Boltzmann Method (LBM)** solver directly on an **STM32F407VGT6** microcontroller in bare-metal C++, paired with a zero-HAL custom USB OTG FS CDC stack and a Win32 GDI host visualizer.
