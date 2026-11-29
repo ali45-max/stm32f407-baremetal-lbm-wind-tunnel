@@ -3,10 +3,11 @@
 A real-time Computational Fluid Dynamics (CFD) wind tunnel running a **D2Q9 Lattice Boltzmann Method (LBM)** solver directly on an **STM32F407VGT6** microcontroller in bare-metal C++, paired with a zero-HAL custom USB OTG FS CDC stack and a Win32 GDI host visualizer.
 ## Live Hardware Demos
 
-### 1. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
+### 2. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
 https://github.com/user-attachments/assets/2c351f96-f1b9-463b-a5e4-d4a2a645a0ce
 
-### 2. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
+
+### 1. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
 
 https://github.com/user-attachments/assets/442900ba-6fe9-4f17-86f9-aaedd3c86fa9
 
