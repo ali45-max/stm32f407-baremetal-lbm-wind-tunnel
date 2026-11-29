@@ -1,18 +1,17 @@
-
-
 ﻿# STM32F407 Bare-Metal D2Q9 LBM Wind Tunnel & Custom USB OTG FS CDC Driver
 
 A real-time Computational Fluid Dynamics (CFD) wind tunnel running a **D2Q9 Lattice Boltzmann Method (LBM)** solver directly on an **STM32F407VGT6** microcontroller in bare-metal C++, paired with a zero-HAL custom USB OTG FS CDC stack and a Win32 GDI host visualizer.
+
 ## Live Hardware Demos
 
-### 2. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
+### 1. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
 https://github.com/user-attachments/assets/2c351f96-f1b9-463b-a5e4-d4a2a645a0ce
 
-
-### 1. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
-
+### 2. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
 https://github.com/user-attachments/assets/442900ba-6fe9-4f17-86f9-aaedd3c86fa9
 
+### 3. Interactive Mouse-Controlled Moving Obstacle & Wake Dynamics (921.6k Baud USB CDC)
+https://github.com/ali45-max/stm32f407-baremetal-lbm-wind-tunnel/raw/main/assets/interactive_usb_demo.mp4
 
 ## System Architecture
 
@@ -29,3 +28,4 @@ https://github.com/user-attachments/assets/442900ba-6fe9-4f17-86f9-aaedd3c86fa9
 | `firmware/Startup/` | Cortex-M4 vector table and early FPU-enabling `Reset_Handler` assembly startup |
 | `firmware/*.ld` | STM32F407VGT6 Flash and SRAM memory layout linker scripts |
 | `viewer_usb.cpp` | Win32 GDI real-time heatmap renderer with interactive mouse obstacle & AoA wheel control |
+| `assets/interactive_usb_demo.mp4` | Live capture of real-time mouse-driven cylinder boundary interaction over USB CDC |
