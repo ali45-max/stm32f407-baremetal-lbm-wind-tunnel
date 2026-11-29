@@ -4,14 +4,14 @@ A real-time Computational Fluid Dynamics (CFD) wind tunnel running a **D2Q9 Latt
 
 ## Live Hardware Demos
 
-### 1. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
-https://github.com/user-attachments/assets/2c351f96-f1b9-463b-a5e4-d4a2a645a0ce
+### 1. Interactive Mouse-Controlled Moving Obstacle & Wake Dynamics (921.6k Baud USB OTG FS CDC)
+https://github.com/ali45-max/stm32f407-baremetal-lbm-wind-tunnel/raw/main/assets/interactive_usb_demo.mp4
 
-### 2. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
+### 2. Real-Time Tilt-Controlled Airfoil & Stall Dynamics (USB OTG FS CDC)
 https://github.com/user-attachments/assets/442900ba-6fe9-4f17-86f9-aaedd3c86fa9
 
-### 3. Interactive Mouse-Controlled Moving Obstacle & Wake Dynamics (921.6k Baud USB CDC)
-https://github.com/ali45-max/stm32f407-baremetal-lbm-wind-tunnel/raw/main/assets/interactive_usb_demo.mp4
+### 3. D2Q9 Kármán Vortex Street Shedding (SWD Memory-Mapped Framebuffer)
+https://github.com/user-attachments/assets/2c351f96-f1b9-463b-a5e4-d4a2a645a0ce
 
 ## System Architecture
 
